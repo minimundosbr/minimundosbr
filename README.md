@@ -17,15 +17,15 @@
 - Age: 22
 - Location: Sorocaba - SP, Brazil
 - Stack: Go - AngularJS - SQL
-- Hobby: Gaming (rythm games, rpgs, strategy games) and music
+- Hobby: Gaming (rhythm games, rpgs, strategy games) and music
 - University: Systems Analysis and Development (in progress)
 - Already employed, but open to freelance and new opportunities.
 
-## Actually Working On
-- **[animeGo-cli](https://github.com/minimundosbr/animeGo-cli)**: A terminal app in Go to search, watch and sync progress with [AniList](https://anilist.co), where the main objective is to provide support to Brazillian users that can't watch anime with english subtitles. Built in public, following Clean Architecture principles. ***WIP***
+## Currently Working On
+- **[animeGo-cli](https://github.com/minimundosbr/animeGo-cli)**: A terminal app in Go to search, watch and sync progress with [AniList](https://anilist.co), where the main objective is to provide support to Brazilian users that can't watch anime with english subtitles. Built in public, following Clean Architecture principles. ***WIP***
 - **[osu-map-collection](https://osu-map-collections.vercel.app/)**: Contributing to the idea of creating a comprehensive and user-friendly platform for organizing and sharing osu! collections, a.k.a tourneys pools and warmups/enhancement lists. Main idea created by [ots-joaka](https://joaka.vercel.app/), I'm involved as the main developer and contributor, bringing my expertise to enhance the platform, and bringing good practices of development principles to the project. ***WIP***
 
-## Tech Languages:
+## Tech Stack:
 - Backend:
 <div>
     <a target="_blank" href="https://golang.org" alt="Go">
@@ -83,6 +83,6 @@
 Portuguese (Native) - English (Advanced) - French (Basic) - Spanish (Basic)
 
 ## Curiosities
-- Played Osu! tourneys at the past
-- Already played profesionally on cod:warzone
+- Played Osu! tourneys in the past
+- Already played professionally on cod:warzone
 - I'm really competitive.
